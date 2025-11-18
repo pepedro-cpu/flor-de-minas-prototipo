@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flor de Minas - Catálogo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="logo">
+            <a href="index.html">
+                <img src="materials/logo.jpg" alt="Flor de Minas" onerror="this.onerror=null; this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <div style="color: white; font-size: 24px; font-weight: bold; display: none;">🌸 Flor de Minas</div>
+            </a>
+        </div>
+        <div class="busca">
+            <input type="text" id="campoBusca" placeholder="Buscar flores, arranjos...">
+            <button id="btnBusca"><i class="bi bi-search"></i></button>
+        </div>
+        <div class="icones">
+            <button class="user" onclick="window.location.href='login.html'"><i class="bi bi-person-circle"></i></button>
+            <button class="carrinho" onclick="window.location.href='checkout.html'">
+                <i class="bi bi-cart3"></i>
+                <span id="contador-carrinho-header">0</span>
+            </button>
+        </div>
+    </header>
+
+    <nav class="menu">
+        <button id="btnMaisVendidos">MAIS VENDIDOS</button>
+        <button id="btnOfertas">OFERTAS DO DIA</button>
+        <button class="ajuda" onclick="window.location.href='#ajuda'">AJUDA</button>
+    </nav>
+
+    <section class="banner">
+        <div class="banner-texto">
+            <h1>Encante com o melhor da Flor de Minas</h1>
+            <p>Buquês e arranjos perfeitos para cada momento especial</p>
+            <a href="#catalogo" class="botao-banner">Ver Catálogo</a>
+        </div>
+    </section>
+
+    <main class="catalogo" id="catalogo">
+    </main>
+
+  <main class="catalogo" id="catalogo">
+    <div class="produto" data-nome="Buquê de noiva">
+      <img src="materials/flor2.jpg" alt="Buquê de noiva">
+      <p class="nome">Buquê de noiva</p>
+      <p class="preco">R$149,90</p>
+    </div>
+
+    <div class="produto" data-nome="Buquê de girassol">
+      <img src="materials/gira2-removebg-preview.png" alt="Buquê de girassol">
+      <p class="nome">Buquê de girassol</p>
+      <p class="preco">R$113,90</p>
+    </div>
+
+    <div class="produto" data-nome="Buquê de rosas">
+      <img src="materials/flor.png" alt="Buquê de rosas">
+      <p class="nome">Buquê de rosas</p>
+      <p class="preco">R$124,99</p>
+    </div>
+
+    <div class="produto" data-nome="Buquê de margaridas">
+      <img src="materials/mimo.webp" alt="Buquê de margaridas">
+      <p class="nome">Buquê de margaridas</p>
+      <p class="preco">R$23,00</p>
+    </div>
+
+    <div class="produto" data-nome="Buquê de tulipas">
+      <img src="materials/tulipas.png" alt="Buquê de tulipas">
+      <p class="nome">Buquê de tulipas</p>
+      <p class="preco">R$89,90</p>
+    </div>
+
+    <div class="produto" data-nome="Buquê de rosas vermelhas">
+      <img src="materials/rosas vermelhas.png" alt="Buquê de rosas vermelhas">
+      <p class="nome">Buquê de rosas vermelhas</p>
+      <p class="preco">R$139,90</p>
+    </div>
+
+    <div class="produto" data-nome="Buquê sortido">
+      <img src="materials/sortido.png" alt="Buquê sortido">
+      <p class="nome">Buquê sortido</p>
+      <p class="preco">R$99,90</p>
+    </div>
+
+    <div class="produto" data-nome="Buquê branco e vermelho">
+      <img src="materials/branco e vermelho.png" alt="Buquê branco e vermelho">
+      <p class="nome">Buquê branco e vermelho</p>
+      <p class="preco">R$129,90</p>
+    </div>
+     <div class="produto" data-nome="Buquê branco e vermelho">
+      <img src="materials/alecrim dourado.png" alt="Buquê branco e vermelho">
+      <p class="nome"> Muda de Alecrim</p>
+      <p class="preco">R$13,99</p>
+    </div>
+     <div class="produto" data-nome="Buquê branco e vermelho">
+      <img src="materials/ZAMIOCULCA-removebg-preview.png" alt="Buquê branco e vermelho">
+      <p class="nome">Muda de Zamioculca</p>
+      <p class="preco">R$12,99</p>
+    </div>
+     <div class="produto" data-nome="Buquê branco e vermelho">
+      <img src="materials/lirio222-removebg-preview.png" alt="Buquê branco e vermelho">
+      <p class="nome">Muda de Lirio</p>
+      <p class="preco">R$22,99</p>
+    </div>
+     <div class="produto" data-nome="Buquê branco e vermelho">
+      <img src="materials/ixora-removebg-preview.png" alt="Buquê branco e vermelho">
+      <p class="nome">Muda de Ixora</p>
+      <p class="preco">R$9,99</p>
+    </div>
+     <div class="produto" data-nome="Buquê branco e vermelho">
+      <img src="materials/cravo-removebg-preview.png" alt="Buquê branco e vermelho">
+      <p class="nome">Muda de Cravo</p>
+      <p class="preco">R$84,99</p>
+    </div>
+     <div class="produto" data-nome="Buquê branco e vermelho">
+      <img src="materials/NARCISIO-removebg-preview.png" alt="Buquê branco e vermelho">
+      <p class="nome">Bulbo de Narciso
+      <p class="preco">R$174,99</p>
+    </div>
+     <div class="produto" data-nome="Buquê branco e vermelho">
+      <img src="materials/hortensia.png" alt="Buquê branco e vermelho">
+      <p class="nome">Muda de Hortênsia</p>
+      <p class="preco">R$240,99</p>
+    </div>
+     <div class="produto" data-nome="Buquê branco e vermelho">
+      <img src="materials/adubo-removebg-preview.png" alt="Buquê branco e vermelho">
+      <p class="nome">Adubo Orgânico</p>
+      <p class="preco">R$34,99</p>
+    </div>        
+  </main>
+    <footer class="rodape">
+        <p>&copy; 2025 Flor de Minas - Todos os direitos reservados</p>
+        <p>Feito com 💚 em Minas Gerais</p>
+    </footer>
+    
+
+    <a href="https://wa.me/5534996610451" target="_blank" class="whatsapp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <script src="js/catalogo.js"></script>
+</body>
+</html>

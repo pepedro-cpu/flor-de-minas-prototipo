@@ -1,0 +1,144 @@
+.checkout-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.checkout-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.pagamento-opcoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.opcao-pagamento {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    border: 1px solid #e6e6e6;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.opcao-pagamento:hover {
+    border-color: var(--accent);
+}
+
+.opcao-pagamento input[type="radio"] {
+    width: auto;
+    margin: 0;
+}
+
+.dados-pagamento {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+#resumo-produtos {
+    margin-bottom: 20px;
+}
+
+.resumo-produto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.resumo-produto:last-child {
+    border-bottom: none;
+}
+
+.produto-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.produto-thumb {
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.produto-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.produto-nome {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.produto-quantidade {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.produto-preco {
+    font-weight: 600;
+    color: var(--accent-dark);
+}
+
+.resumo-totais {
+    border-top: 1px solid #e6e6e6;
+    padding-top: 15px;
+}
+
+.resumo-linha {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.resumo-linha.total {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--accent-dark);
+    border-top: 1px solid #e6e6e6;
+    padding-top: 10px;
+    margin-top: 10px;
+}
+
+.seguranca {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+@media (max-width: 768px) {
+    .checkout-container {
+        padding: 20px 15px;
+    }
+    
+    .checkout-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .pagamento-opcoes {
+        grid-template-columns: 1fr;
+    }
+    
+    .field-group {
+        grid-template-columns: 1fr;
+    }
+}

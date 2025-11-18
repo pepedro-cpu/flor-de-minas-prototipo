@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flor de Minas - Painel Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="admin-header">
+            <div class="logo">FM</div>
+            <div class="admin-info">
+                <h1>Painel do Administrador</h1>
+                <p>Adicionar e gerenciar produtos - Dono da floricultura</p>
+            </div>
+            <button class="logout-btn" onclick="admin.logout()">Sair</button>
+        </header>
+
+        <section class="card">
+            <h2>Adicionar novo produto</h2>
+            <form id="add-product-form" enctype="multipart/form-data">
+                <div class="field">
+                    <label>Foto principal *</label>
+                    <input type="file" id="foto-principal" accept="image/*" required>
+                </div>
+                
+                <div class="field">
+                    <label>Fotos adicionais</label>
+                    <input type="file" id="fotos-adicionais" accept="image/*" multiple>
+                </div>
+
+                <div class="field">
+                    <label>Nome da planta *</label>
+                    <input type="text" id="nome" placeholder="Ex: Rosa Vermelha" required>
+                </div>
+
+                <div class="field">
+                    <label>Preço (R$) *</label>
+                    <input type="number" id="preco" min="0" step="0.01" placeholder="0.00" required>
+                </div>
+
+                <div class="field">
+                    <label>Quantidade disponível *</label>
+                    <input type="number" id="quantidade" min="0" value="1" required>
+                </div>
+
+                <div class="field">
+                    <label>Descrição</label>
+                    <textarea id="descricao" placeholder="Descrição do produto..."></textarea>
+                </div>
+
+                <div class="field">
+                    <label>Hashtags (separe por espaço)</label>
+                    <input type="text" id="hashtags" placeholder="#rosa #vermelha #sazonal">
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="button primary">Adicionar Produto</button>
+                    <button type="reset" class="button ghost">Limpar</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <h3>Produtos Cadastrados</h3>
+            <div id="products-list" class="products-list">
+                <!-- Produtos carregados via JavaScript -->
+            </div>
+        </section>
+
+        <section class="card">
+            <h3>Pedidos Recentes</h3>
+            <div id="orders-list" class="orders-list">
+                <!-- Pedidos carregados via JavaScript -->
+            </div>
+        </section>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

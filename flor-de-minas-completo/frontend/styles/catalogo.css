@@ -1,0 +1,114 @@
+.menu {
+    display: flex;
+    justify-content: center;
+    background-color: rgba(234, 214, 231, 0.8);
+    padding: 12px;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.menu button {
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid #4a0f57;
+    padding: 8px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #4a0f57;
+    transition: all 0.3s ease;
+}
+
+.menu button:hover {
+    background: #4a0f57;
+    color: #fff;
+}
+
+.menu .ajuda {
+    background: #4a0f57;
+    color: #fff;
+}
+
+.menu .ajuda:hover {
+    background: #3a0c45;
+}
+
+.banner {
+    background: url('frontend\materials\bannerflores.png') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+    position: relative;
+}
+
+.banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(74, 15, 87, 0.55);
+}
+
+.banner-texto {
+    position: relative;
+    z-index: 1;
+}
+
+.banner h1 {
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.banner p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.botao-banner {
+    background: white;
+    color: #4a0f57;
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s, color 0.3s;
+    display: inline-block;
+}
+
+.botao-banner:hover {
+    background: #4a0f57;
+    color: white;
+}
+
+.produto-actions {
+    margin-top: 15px;
+}
+
+.produto-actions .button {
+    padding: 8px 16px;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .menu {
+        padding: 10px;
+        gap: 10px;
+    }
+    
+    .menu button {
+        padding: 6px 15px;
+        font-size: 14px;
+    }
+    
+    .banner {
+        padding: 60px 20px;
+    }
+    
+    .banner h1 {
+        font-size: 1.7rem;
+    }
+    
+    .banner p {
+        font-size: 1rem;
+    }
+}

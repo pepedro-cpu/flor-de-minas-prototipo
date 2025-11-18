@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Flor de Minas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/checkout.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="logo">
+            <a href="index.html">
+                <img src="materials/logo.jpg" alt="Flor de Minas" onerror="this.onerror=null; this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <div style="color: white; font-size: 24px; font-weight: bold; display: none;">🌸 Flor de Minas</div>
+            </a>
+        </div>
+        <div class="busca">
+            <input type="text" id="campoBusca" placeholder="Buscar flores, arranjos...">
+            <button id="btnBusca"><i class="bi bi-search"></i></button>
+        </div>
+        <div class="icones">
+            <button class="user" onclick="window.location.href='usuario.html'"><i class="bi bi-person-circle"></i></button>
+            <button class="carrinho" onclick="window.location.href='checkout.html'">
+                <i class="bi bi-cart3"></i>
+                <span id="contador-carrinho-header">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="checkout-container">
+        <h1>Finalizar Compra</h1>
+        
+        <div class="checkout-content">
+            <!-- Conteúdo do checkout permanece igual -->
+            <!-- ... -->
+        </div>
+    </main>
+
+    <a href="https://wa.me/5534996610451" target="_blank" class="whatsapp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <script src="js/checkout.js"></script>
+</body>
+</html>
